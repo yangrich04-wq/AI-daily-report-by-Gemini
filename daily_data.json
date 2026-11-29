@@ -1,63 +1,63 @@
 {
-  "updatedAt": "2026年11月28日",
+  "updatedAt": "2026年11月29日",
   "todayDigests": [
     {
-      "id": "auto_20261128_1",
+      "id": "auto_20261129_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "Gemini 赋能金州勇士：重塑球队运营与球迷体验",
-      "summary": "谷歌 Gemini 与金州体育达成合作，为勇士队、女武神队及大通中心提供 AI 支持，全面升级球迷互动体验与商业运营效率。这表明大模型正加速落地传统体育与文娱产业，未来擅长将 AI 工具融入运营与用户体验设计的复合型人才将更具就业优势。",
+      "title": "Gemini 携手金州勇士，重塑球队运营与观赛体验",
+      "summary": "谷歌 Gemini 与金州体育集团达成合作，全面赋能 NBA 勇士队、WNBA 女武神队及大通中心的商业运营与球迷互动体验。这表明大模型正加速渗透进体育娱乐等传统线下产业。未来涉足体育管理、数字营销及内容运营的同学，将迎来更多结合 AI 工具提升行业效率的就业机会。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
     },
     {
-      "id": "auto_20261128_2",
+      "id": "auto_20261129_2",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "更懂你的谷歌搜索：AI 模式打通个人数据实现专属定制",
-      "summary": "谷歌搜索在 AI 模式下推出个性化智能功能，用户可安全授权连接谷歌钱包、云端硬盘与 Gemini 应用，从而获得高度定制的搜索回答。对学生而言，跨应用检索与个人知识管理正加速融合，善用个人智能代理将成为提升日常学习与科研效率的关键能力。",
+      "title": "更懂你的个性化谷歌搜索：AI 模式接入个人数据",
+      "summary": "用户可在确保安全的前提下，自主选择将谷歌钱包、云端硬盘与 Gemini 应用接入搜索 AI 模式的“个人智能”功能，获取高度定制化的解答。AI 搜索正从通用的公开信息检索演变为结合个人上下文的专属助理。同学们在日常学习中善用这类打通个人资料库的 AI 工具，能大幅缩短资料整理与跨文档查找的时间。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
     },
     {
-      "id": "auto_20261128_3",
+      "id": "auto_20261129_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "GPT-6 展现原生蛋白质设计能力，迈向生物科研新阶段",
-      "summary": "GPT-6 模型能够结合推理与编程能力直接设计蛋白质结构与序列，并在针对五个靶点的实验室测试中均发现了有效的结合证据。这一突破证明通用大模型已具备解决前沿生命科学难题的潜力，生物、医药及理工科学生应尽早关注并掌握“AI+科研”的新范式。",
+      "title": "GPT-6 展现原生蛋白质设计能力，已获五项靶点实验验证",
+      "summary": "GPT-6 模型已能够直接借助推理与代码生成能力设计蛋白质结构及序列，且实验室测试证实了其设计成果在五个靶点上的有效结合。通用大模型正突破纯文本范畴，展现出直接参与底层科学研发的巨大潜力。生物医药、化学及交叉学科的学生应尽早熟悉并掌握“AI+科学计算”的研究新范式。",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
     },
     {
-      "id": "auto_20261128_4",
+      "id": "auto_20261129_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "业余天文爱好者借助 Codex 与 Astra 搜寻系外行星",
-      "summary": "两名业余天文学家利用 Codex 和 Astra 工具，成功从 NASA 开普勒与 TESS 太空望远镜的公开数据中发掘出潜在的系外行星。这充分说明 AI 编程与分析工具正大幅降低科研门槛，学生即使缺乏深厚的代码背景，也能借助 AI 挖掘公开数据集开展创新研究。",
+      "title": "业余天文爱好者借助 Astra 与 Codex 探寻系外行星",
+      "summary": "两名业余天文爱好者利用 Codex 与 Astra 工具，成功从 NASA 开普勒及 TESS 太空望远镜的公开数据集中筛选出了潜在的系外行星。AI 编程与智能分析工具正在显著拉平专业科研的技术门槛。即便是非计算机专业的同学，如今也能依托 AI 辅助处理大规模开放科研数据，开展独立探索。",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/searching-for-distant-planets-with-astra"
     },
     {
-      "id": "auto_20261128_5",
+      "id": "auto_20261129_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "AI 自动化请求激增，美国地方政府公开记录系统承压",
-      "summary": "随着 AI 工具被大量用于批量生成和提交政府信息公开请求，美国小型城镇原本人手紧缺的基层行政系统正面临严峻的处理压力。这一现象折射出 AI 在降低信息获取成本的同时也带来了公共治理与流程过载的新挑战，公共管理与政务数字化方向的同学需提前思考技术治理之道。",
+      "title": "AI 自动化浪潮来袭，美国公开记录系统面临超负荷压力",
+      "summary": "随着 AI 工具普及，美国许多像佛蒙特州潘顿镇这样人口仅数百人、事务高度依赖少数基层职员的小型市政机构，其公开信息处理系统正面临巨大冲击。AI 大幅降低了批量发起数据请求与生成文书的成本，却让传统公共行政体系难以招架。这对关注公共管理、政务数字化及信息合规领域的同学提示了一个新方向：如何构建能抵御 AI 过载的韧性治理制度。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
     },
     {
-      "id": "auto_20261128_6",
+      "id": "auto_20261129_6",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "知名哲学家质疑 Anthropic 关于“AI 意识”的论点",
-      "summary": "Anthropic 近期公开提及 AI 存在产生意识的可能性，但这一观点遭到了著名哲学家的明确质疑。这场围绕“机器意识”的跨界思辨提醒我们，在技术快速演进的背景下，AI 伦理、认知科学与哲学交叉领域的研究与就业价值正变得愈发重要。",
+      "title": "著名哲学家发声，质疑 Anthropic 关于 AI 意识的论断",
+      "summary": "针对 Anthropic 近期在上市前提出的“AI 或许可能具备意识”的观点，一位资深哲学家明确表示并不认同并提出学理质疑。随着前沿大模型在对话与推理上愈发拟人化，关于机器意识归属与技术伦理的争论已走入公众与产业视野中心。这为哲学、认知科学、法学及 AI 伦理方向的同学提供了极具现实意义的跨学科研究课题。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/"
     }
