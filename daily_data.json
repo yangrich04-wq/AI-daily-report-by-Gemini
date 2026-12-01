@@ -1,65 +1,65 @@
 {
-  "updatedAt": "2026年11月30日",
+  "updatedAt": "2026年12月1日",
   "todayDigests": [
     {
-      "id": "auto_20261130_1",
+      "id": "auto_20261201_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "谷歌 Gemini 深度赋能金州勇士：从球迷体验到商业运营的全方位变革",
-      "summary": "谷歌 Gemini 与金州体育集团达成合作，为勇士队、女篮 Valkyries 及大通中心提供全新的球迷互动与商业运营支持。这体现了 AI 正在加速渗透体育产业与商业管理领域，对于学习体育管理、商业分析等专业的同学来说，掌握 AI 赋能传统行业的能力将是核心竞争优势。",
+      "title": "How agents are reshaping software engineering",
+      "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
       "sourceTitle": "Google AI Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
     },
     {
-      "id": "auto_20261130_2",
+      "id": "auto_20261201_2",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "谷歌搜索打造专属“个人智能”模式：安全整合云盘与应用数据",
-      "summary": "用户安全连接 Google Drive、Wallet 及 Gemini 后，即可在谷歌搜索的“AI 模式”中获得高度个性化的解答。这标志着 AI 搜索正向个人知识库管理深度延伸，启发学习者关注个人数据隐私保护与个人效率 AI 工具的应用。",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
       "sourceTitle": "Google AI Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
     },
     {
-      "id": "auto_20261130_3",
+      "id": "auto_20261201_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "OpenAI 宣布 GPT-6 具备原生蛋白质设计能力",
-      "summary": "GPT-6 模型展现出利用代码与逻辑推理设计蛋白质结构和序列的能力，并在5个靶点的实验室测试中验证了结合活性。这预示着 AI 正在深刻改变生物医药研发范式，“AI+生物/化学”复合型背景人才在科研与就业市场上将大有可为。",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
       "sourceTitle": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+      "sourceUrl": "https://openai.com/business/customer-stories/netomi-2026"
     },
     {
-      "id": "auto_20261130_4",
+      "id": "auto_20261201_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "借助 AI 探索宇宙：业余天文学家使用 Astra 与 Codex 发现系外行星",
-      "summary": "两位业余天文学家借助 OpenAI 的 Codex 和 Astra 模型，成功在 NASA 空间望远镜的公开数据中找到了潜在的系外行星。这表明 AI 大幅降低了前沿科研的门槛，鼓励同学们积极运用 AI 工具开展跨学科项目实践与自主探索。",
+      "title": "People must remain in control of the future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
       "sourceTitle": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/searching-for-distant-planets-with-astra"
+      "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future"
     },
     {
-      "id": "auto_20261130_5",
+      "id": "auto_20261201_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "AI 批量生成请求给美国政务公开系统带来沉重负担",
-      "summary": "AI 工具的普及导致大量的自动政务信息公开请求涌入基层政府，严重超出了地方工作人员的处理负荷。这一现象揭示了 AI 发展带来的行政效能与监管挑战，提醒公共管理和法学相关专业的学生关注 AI 时代下的治理体系创新与合规难题。",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tas...",
       "sourceTitle": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
+      "sourceUrl": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
     },
     {
-      "id": "auto_20261130_6",
+      "id": "auto_20261201_6",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "知名哲学家反驳 Anthropic：质疑 AI 具备意识的说法",
-      "summary": "针对 Anthropic 提出的“AI 可能产生意识”观点，顶尖哲学家表达了强烈质疑，再次掀起学术界对 AI 意识与伦理的讨论。这表明大模型的演进已不仅是技术突破，更涉及哲学与认知科学层面，提示人工智能学习者需具备跨学科伦理思辨能力。",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculatio...",
       "sourceTitle": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/"
+      "sourceUrl": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
     }
   ]
 }
