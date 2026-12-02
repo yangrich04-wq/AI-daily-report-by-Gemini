@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026年12月1日",
+  "updatedAt": "2026年12月3日",
   "todayDigests": [
     {
-      "id": "auto_20261201_1",
+      "id": "auto_20261203_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
@@ -12,7 +12,7 @@
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
     },
     {
-      "id": "auto_20261201_2",
+      "id": "auto_20261203_2",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
@@ -22,44 +22,44 @@
       "sourceUrl": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
     },
     {
-      "id": "auto_20261201_3",
+      "id": "auto_20261203_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
       "sourceTitle": "OpenAI News",
-      "sourceUrl": "https://openai.com/business/customer-stories/netomi-2026"
+      "sourceUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
     },
     {
-      "id": "auto_20261201_4",
+      "id": "auto_20261203_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "People must remain in control of the future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
       "sourceTitle": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+      "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026"
     },
     {
-      "id": "auto_20261201_5",
+      "id": "auto_20261203_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tas...",
+      "title": "Building the next cognitive network",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and da...",
       "sourceTitle": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+      "sourceUrl": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/"
     },
     {
-      "id": "auto_20261201_6",
+      "id": "auto_20261203_6",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news comes after days of speculatio...",
+      "title": "Securing the enterprise with AI detection and response",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the result...",
       "sourceTitle": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+      "sourceUrl": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/"
     }
   ]
 }
