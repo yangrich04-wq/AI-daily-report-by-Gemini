@@ -6,8 +6,8 @@
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "title": "Gemini API 推出对话中途动态更新指令功能",
+      "summary": "Gemini API 现已支持在对话进行过程中动态更新系统指令和工具调用，同时保留原有的提示词缓存（Prompt Cache）。这一核心改进大幅降低了长对话场景下的开发成本与响应延迟，让多步交互状态切换更加流畅。对于学习 AI 应用开发的同学而言，利用好动态指令与缓存机制，能帮你设计出更省算力且更灵活的智能体项目。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
     },
@@ -16,8 +16,8 @@
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "The latest AI news we announced in November 2026",
-      "summary": "Here are Google’s latest AI updates from November 2026",
+      "title": "Google 2026 年 11 月最新 AI 动态汇总",
+      "summary": "Google 官方系统梳理了 2026 年 11 月发布的多项核心 AI 技术与产品更新，集中展示了其在模型能力与开发者工具上的最新进展。这类月度盘点能帮助我们快速串联技术演进脉络，避免在碎片化信息中迷失方向。建议同学们定期复盘科技大厂的月报，从中敏锐捕捉科研选题灵感与未来求职的热门技术栈。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
     },
@@ -26,8 +26,8 @@
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "How we measure alignment",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "title": "OpenAI 揭秘：我们如何评估 AI 对齐程度",
+      "summary": "OpenAI 详细介绍了评估模型对齐（Alignment）的三大核心手段：静态评测、训练与部署期间的实时监控，以及对抗性审计，并深入剖析了各自的优势与盲区。随着大模型广泛落地，如何科学度量 AI 行为是否安全可靠已成为行业核心议题。对关注大模型安全或算法评测岗的同学来说，构建多维度的评估思维将是未来极具含金量的竞争力。",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/how-we-measure-alignment"
     },
@@ -36,8 +36,8 @@
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "title": "Intuit 携手 OpenAI 打造 NightFalcon，护航复杂业务流安全",
+      "summary": "软件巨头 Intuit 与 OpenAI 合作推出 NightFalcon 系统，将企业特有的业务背景与前沿网络安全 AI 能力深度结合，实现安全威胁的自动化排查与修复指导。这标志着 AI 正从辅助效率工具，加速演进为深入核心业务流的自动化安全防线。未来有志于进入金融科技或网安领域的同学，不妨重点培养“垂直领域知识+AI 安全能力”的复合型视野。",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/business/customer-stories/intuit"
     },
@@ -46,8 +46,8 @@
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "Rethinking governance for AI at scale",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully d...",
+      "title": "规模化应用时代，重新思考 AI 治理之道",
+      "summary": "文章指出，优秀的系统设计往往是“无形”的，大规模 AI 治理也应像设计精良的城市交通系统一样，让合规与安全机制自然融入体验，而非给使用者制造理解门槛。面对 AI 技术的普及，业界对“嵌入式、低摩擦”治理方案的需求正快速升温。这种兼顾产品体验与治理规则的设计哲学，对未来从事 AI 产品设计或科技政策研究的同学颇具启发。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
     },
@@ -56,8 +56,8 @@
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "Building for two complementary modes of AI work",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2...",
+      "title": "构建互补型 AI 工作模式：合理界定人机权限",
+      "summary": "在预测显示 AI 即将解决 80% 常见客服问题的背景下，决定授予 AI 系统多少自主权限的关键，在于判断“人在回路（Human-in-the-loop）”是否真能提升最终结果。未来的系统构建需要精准区分并协同“AI 自主执行”与“人类深度参与”这两种互补模式。对即将步入职场的学生而言，学会驾驭人机分工、专攻 AI 难以覆盖的复杂决策环节，将成为不可替代的核心优势。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
     }
