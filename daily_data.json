@@ -1,63 +1,63 @@
 {
-  "updatedAt": "2026年12月4日",
+  "updatedAt": "2026年12月5日",
   "todayDigests": [
     {
-      "id": "auto_20261204_1",
+      "id": "auto_20261205_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "Gemini API 推出对话中途动态更新指令功能",
-      "summary": "Gemini API 现已支持在对话进行过程中动态更新系统指令和工具调用，同时保留原有的提示词缓存（Prompt Cache）。这一核心改进大幅降低了长对话场景下的开发成本与响应延迟，让多步交互状态切换更加流畅。对于学习 AI 应用开发的同学而言，利用好动态指令与缓存机制，能帮你设计出更省算力且更灵活的智能体项目。",
+      "title": "Gemini API 推出会话中途动态指令功能",
+      "summary": "Gemini API 现已支持在多轮对话中动态更新系统指令与调用工具，且无需重置提示词缓存（Prompt Cache）。这项升级显著降低了长上下文对话的延迟与调用成本，让智能体（Agent）的任务切换更平滑。对于从事大模型应用开发的同学，理解上下文管理与缓存优化已成为打造生产级 AI 产品的核心技能。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
     },
     {
-      "id": "auto_20261204_2",
+      "id": "auto_20261205_2",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "Google 2026 年 11 月最新 AI 动态汇总",
-      "summary": "Google 官方系统梳理了 2026 年 11 月发布的多项核心 AI 技术与产品更新，集中展示了其在模型能力与开发者工具上的最新进展。这类月度盘点能帮助我们快速串联技术演进脉络，避免在碎片化信息中迷失方向。建议同学们定期复盘科技大厂的月报，从中敏锐捕捉科研选题灵感与未来求职的热门技术栈。",
+      "title": "谷歌发布 2026 年 11 月最新 AI 进展盘点",
+      "summary": "谷歌集中梳理了 11 月份在底层模型能力、开发者生态及产品功能上的最新升级。随着主流大厂的技术迭代周期持续压缩，AI 工具正在快速重塑各行各业的日常工作流。建议同学们紧跟前沿功能演进，及时将其融入日常科研、代码编写和项目实践中。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
     },
     {
-      "id": "auto_20261204_3",
+      "id": "auto_20261205_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "OpenAI 揭秘：我们如何评估 AI 对齐程度",
-      "summary": "OpenAI 详细介绍了评估模型对齐（Alignment）的三大核心手段：静态评测、训练与部署期间的实时监控，以及对抗性审计，并深入剖析了各自的优势与盲区。随着大模型广泛落地，如何科学度量 AI 行为是否安全可靠已成为行业核心议题。对关注大模型安全或算法评测岗的同学来说，构建多维度的评估思维将是未来极具含金量的竞争力。",
+      "title": "OpenAI 面向加州公职人员拓展 AI 工具普惠政策",
+      "summary": "OpenAI 宣布为加州符合条件的政府及公共机构免除 ChatGPT 企业版用户平台月费，并提供 50% 的用量折扣。这标志着大模型正在由商业场景深度渗透至公共服务与政务决策全流程。未来公共管理、法学及文科类岗位将高度依赖 AI 协同，文科生及早培养数字化与 Prompt 交互能力尤为关键。",
       "sourceTitle": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/how-we-measure-alignment"
+      "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government"
     },
     {
-      "id": "auto_20261204_4",
+      "id": "auto_20261205_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "Intuit 携手 OpenAI 打造 NightFalcon，护航复杂业务流安全",
-      "summary": "软件巨头 Intuit 与 OpenAI 合作推出 NightFalcon 系统，将企业特有的业务背景与前沿网络安全 AI 能力深度结合，实现安全威胁的自动化排查与修复指导。这标志着 AI 正从辅助效率工具，加速演进为深入核心业务流的自动化安全防线。未来有志于进入金融科技或网安领域的同学，不妨重点培养“垂直领域知识+AI 安全能力”的复合型视野。",
+      "title": "Sierra 借助 Codex 仅用 2 天完成原本 3 个月的开发工作",
+      "summary": "Sierra 公司利用 OpenAI Codex 高效搭建了企业内部 AI 平台，原本需耗时三个月的工程量在 2 天内即告完成，大幅加速了代码上线与知识检索。AI 编码工具已将软件交付效率提升数倍，基础代码搬运的价值正被严重稀释。计算机与软件专业学生应尽快从“初级码农思维”转型，将核心精力放在系统架构设计与解决复杂业务问题上。",
       "sourceTitle": "OpenAI News",
-      "sourceUrl": "https://openai.com/business/customer-stories/intuit"
+      "sourceUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
     },
     {
-      "id": "auto_20261204_5",
+      "id": "auto_20261205_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "规模化应用时代，重新思考 AI 治理之道",
-      "summary": "文章指出，优秀的系统设计往往是“无形”的，大规模 AI 治理也应像设计精良的城市交通系统一样，让合规与安全机制自然融入体验，而非给使用者制造理解门槛。面对 AI 技术的普及，业界对“嵌入式、低摩擦”治理方案的需求正快速升温。这种兼顾产品体验与治理规则的设计哲学，对未来从事 AI 产品设计或科技政策研究的同学颇具启发。",
+      "title": "《麻省理工科技评论》：重构大规模 AI 时代的治理体系",
+      "summary": "文章指出最成熟的 AI 治理方案应如优秀的公共基础设施般润物无声，在确保安全合规的同时不给用户增加冗余认知负担。随着大模型应用规模化落地，合规审查、伦理约束与工程可靠性已成为行业刚需。这为计算机科学、法学与社会学的交叉学科人才带来了全新机遇，“AI 治理与合规”正在演化为热门的新兴职业赛道。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
     },
     {
-      "id": "auto_20261204_6",
+      "id": "auto_20261205_6",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "构建互补型 AI 工作模式：合理界定人机权限",
-      "summary": "在预测显示 AI 即将解决 80% 常见客服问题的背景下，决定授予 AI 系统多少自主权限的关键，在于判断“人在回路（Human-in-the-loop）”是否真能提升最终结果。未来的系统构建需要精准区分并协同“AI 自主执行”与“人类深度参与”这两种互补模式。对即将步入职场的学生而言，学会驾驭人机分工、专攻 AI 难以覆盖的复杂决策环节，将成为不可替代的核心优势。",
+      "title": "兼顾自动化与协同：构建 AI 工作的双重模式",
+      "summary": "在评估是否赋予 AI 自主决策权时，关键在于“人工介入（Human-in-the-loop）”是否能真正改善结果质量。未来职场将明确区分为常规流程的高效全自动执行，以及复杂边界场景的深度人机协同两种模式。同学们需要提升自身的批判性思维与高阶决策把控力，才能在未来的团队协作中承担主导者角色，而非被自动化淘汰。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
     }
