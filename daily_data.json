@@ -1,63 +1,63 @@
 {
-  "updatedAt": "2026年12月6日",
+  "updatedAt": "2026年12月7日",
   "todayDigests": [
     {
-      "id": "auto_20261206_1",
+      "id": "auto_20261207_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "Gemini API 推出对话中途动态更新指令功能",
-      "summary": "开发者现在可以在多轮对话中途动态修改系统指令和调用工具，同时完整保留提示词缓存（Prompt Cache）。这一更新能够显著降低复杂智能体应用的推理成本与响应延迟。对于正在学习开发 AI 应用的同学，在构建多步骤学习助手或实战项目时，将能更灵活地控制 AI 的角色与任务切换。",
+      "title": "Gemini API 推出对话中动态修改系统指令与工具功能",
+      "summary": "Gemini API 现支持在保留 Prompt 缓存的前提下，中途更新对话的系统指令与工具配置。这一升级大幅降低了多轮长对话与复杂 Agent 开发的计算延迟与成本。对于技术方向的学生来说，掌握 Prompt 缓存与动态上下文管理将成为未来大模型工程开发的核心竞争力。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
     },
     {
-      "id": "auto_20261206_2",
+      "id": "auto_20261207_2",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "Google 2026年11月 AI 重要更新汇总",
-      "summary": "Google 官方梳理并回顾了 2026 年 11 月在人工智能领域的最新产品进展与技术突破。定期追踪此类头部大厂的月度技术动态，有助于同学们快速把握行业演进风向。建议大家结合自身专业背景，主动发掘新发布的模型工具在文献检索、科研辅助或工程开发中的落地机会。",
+      "title": "谷歌发布 2026 年 11 月最新 AI 成果与技术进展汇总",
+      "summary": "谷歌集中梳理了 2026 年 11 月在模型能力、开发者工具以及落地应用方面的多项重磅更新。建议同学们定期跟踪头部科技大厂的月度动态，以便及时了解最新的技术演进趋势与产业人才需求变化。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
     },
     {
-      "id": "auto_20261206_3",
+      "id": "auto_20261207_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "OpenAI 与 Anthropic 就密码学新进展发表联合声明",
-      "summary": "OpenAI 与 Anthropic 联合指出当前互联网广泛使用的部分加密算法存在安全隐患，并呼吁加快部署不受影响的 NIST 后量子密码标准。随着 AI 能力与算力的快速演进，传统网络安全防线正面临深度重构。对计算机、信息安全等相关专业的同学而言，后量子密码学与 AI 安全将成为极具潜力的前沿就业赛道。",
+      "title": "OpenAI 与 Anthropic 就密码学最新进展发表联合声明",
+      "summary": "两大 AI 巨头联合指出当前传统网络加密机制面临的安全弱点，呼吁加速推广不受影响的 NIST 后量子密码学标准。这表明 AI 算力突破正对传统网络安全形成冲击，提前关注“AI+网络安全”与后量子加密交叉领域的同学将在未来技术市场中极具竞争优势。",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography"
     },
     {
-      "id": "auto_20261206_4",
+      "id": "auto_20261207_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "OpenAI 助力加州公职人员普及企业级 AI 应用",
-      "summary": "符合条件的加州州级及地方政府机构现可免除每名用户的平台月费，并以五折使用费率接入 ChatGPT Enterprise。这标志着生成式 AI 正加速渗透至公共管理与政务服务一线，以大幅提升行政办公效率。对同学们的启发是，未来无论是投身公共部门还是进入传统机构，熟练运用 AI 辅助办公与公文处理都将成为必备基础技能。",
+      "title": "OpenAI 扩大加州公职人员 AI 方案部署范围",
+      "summary": "OpenAI 为加州符合条件的政府及公共机构提供免除月费的 ChatGPT 企业版服务及半价使用折扣，推动 AI 在公共管理领域的普及。随着公共部门加速数字化转型，理解 AI 治理规范并具备 AI 辅助决策能力的复合型人才将迎来更多求职机遇。",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government"
     },
     {
-      "id": "auto_20261206_5",
+      "id": "auto_20261207_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "重新思考大规模部署下的 AI 治理之道",
-      "summary": "文章指出最精妙的设计往往是“无感”的，大规模落地的 AI 治理也应如同顺畅的公共交通系统一样，将安全与合规机制自然融入工作流而不增加额外负担。随着企业级 AI 应用全面铺开，既懂技术架构又熟悉治理规范的复合型人才需求持续走高。同学们在日常项目实践或求职准备中，应注重培养工程落地与“负责任 AI”相结合的产品思维。",
+      "title": "重新思考大规模 AI 系统的无感治理与伦理设计",
+      "summary": "文章提出优秀的 AI 治理应当如公共交通标识般无缝嵌入系统，在保障合规的前提下避免给用户增加额外的理解负担。随着大规模 AI 的广泛普及，能够在产品设计与政策合规之间取得平衡的治理型人才将变得非常稀缺。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
     },
     {
-      "id": "auto_20261206_6",
+      "id": "auto_20261207_6",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "构建人机协作的两种互补型 AI 工作模式",
-      "summary": "文章探讨了如何合理界定 AI 系统的自主权限，核心在于评估“人类介入（Human-in-the-loop）”是否真正能改善最终输出，并援引 Gartner 预测称 AI 将解决八成常规客服问题。未来职场正加速转向“AI 自动处理常规流程 + 人类把控高价值决策”的双轨互补模式。学生在学习过程中，应重点锻炼复杂问题拆解、逻辑把关与结果审核等 AI 难以替代的核心竞争力。",
+      "title": "构建人机协作与完全自动化互补的两种 AI 工作模式",
+      "summary": "在决定给 AI 授予多少自主权时，需要评估人类干预是否真正改善了最终结果；未来绝大多数基础问题将被全自动 AI 解决。这一趋势提醒我们，基础重复性岗位正加速缩减，掌握“人机协作架构设计”与复杂决策能力是未来防范职业风险的关键。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
     }
