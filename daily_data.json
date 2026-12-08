@@ -1,65 +1,65 @@
 {
-  "updatedAt": "2026年12月7日",
+  "updatedAt": "2026年12月8日",
   "todayDigests": [
     {
-      "id": "auto_20261207_1",
+      "id": "auto_20261208_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "Gemini API 推出对话中动态修改系统指令与工具功能",
-      "summary": "Gemini API 现支持在保留 Prompt 缓存的前提下，中途更新对话的系统指令与工具配置。这一升级大幅降低了多轮长对话与复杂 Agent 开发的计算延迟与成本。对于技术方向的学生来说，掌握 Prompt 缓存与动态上下文管理将成为未来大模型工程开发的核心竞争力。",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "sourceTitle": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+    },
+    {
+      "id": "auto_20261208_2",
+      "tag": "Google AI 动态",
+      "color": "indigo",
+      "tab": "capability",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
     },
     {
-      "id": "auto_20261207_2",
-      "tag": "Google AI 动态",
-      "color": "indigo",
-      "tab": "capability",
-      "title": "谷歌发布 2026 年 11 月最新 AI 成果与技术进展汇总",
-      "summary": "谷歌集中梳理了 2026 年 11 月在模型能力、开发者工具以及落地应用方面的多项重磅更新。建议同学们定期跟踪头部科技大厂的月度动态，以便及时了解最新的技术演进趋势与产业人才需求变化。",
-      "sourceTitle": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
-    },
-    {
-      "id": "auto_20261207_3",
+      "id": "auto_20261208_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "OpenAI 与 Anthropic 就密码学最新进展发表联合声明",
-      "summary": "两大 AI 巨头联合指出当前传统网络加密机制面临的安全弱点，呼吁加速推广不受影响的 NIST 后量子密码学标准。这表明 AI 算力突破正对传统网络安全形成冲击，提前关注“AI+网络安全”与后量子加密交叉领域的同学将在未来技术市场中极具竞争优势。",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography"
     },
     {
-      "id": "auto_20261207_4",
+      "id": "auto_20261208_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "OpenAI 扩大加州公职人员 AI 方案部署范围",
-      "summary": "OpenAI 为加州符合条件的政府及公共机构提供免除月费的 ChatGPT 企业版服务及半价使用折扣，推动 AI 在公共管理领域的普及。随着公共部门加速数字化转型，理解 AI 治理规范并具备 AI 辅助决策能力的复合型人才将迎来更多求职机遇。",
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government"
     },
     {
-      "id": "auto_20261207_5",
+      "id": "auto_20261208_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "重新思考大规模 AI 系统的无感治理与伦理设计",
-      "summary": "文章提出优秀的 AI 治理应当如公共交通标识般无缝嵌入系统，在保障合规的前提下避免给用户增加额外的理解负担。随着大规模 AI 的广泛普及，能够在产品设计与政策合规之间取得平衡的治理型人才将变得非常稀缺。",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets be...",
       "sourceTitle": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/"
+      "sourceUrl": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
     },
     {
-      "id": "auto_20261207_6",
+      "id": "auto_20261208_6",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "构建人机协作与完全自动化互补的两种 AI 工作模式",
-      "summary": "在决定给 AI 授予多少自主权时，需要评估人类干预是否真正改善了最终结果；未来绝大多数基础问题将被全自动 AI 解决。这一趋势提醒我们，基础重复性岗位正加速缩减，掌握“人机协作架构设计”与复杂决策能力是未来防范职业风险的关键。",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he to...",
       "sourceTitle": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/"
+      "sourceUrl": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
     }
   ]
 }
