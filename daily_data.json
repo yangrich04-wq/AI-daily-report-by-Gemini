@@ -1,65 +1,65 @@
 {
-  "updatedAt": "2026年12月8日",
+  "updatedAt": "2026年12月9日",
   "todayDigests": [
     {
-      "id": "auto_20261208_1",
+      "id": "auto_20261209_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "title": "谷歌搜索集成图像模型 Nano Banana 3，支持生成与精准修图",
+      "summary": "谷歌在搜索中上线迄今最强的图像模型 Nano Banana 3，支持直接在搜索界面生成图像、开展精准分步编辑并导出透明背景。这一更新大幅降低了制作学习汇报、海报与演示文稿配图的操作门槛。对设计、传媒及运营相关专业的学生而言，善用 AI 快速出图与局部微调正成为提升创作效率的核心技能。",
       "sourceTitle": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/"
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
     },
     {
-      "id": "auto_20261208_2",
+      "id": "auto_20261209_2",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "title": "Google Analytics 推出 Ask Advisor，用对话式洞察复盘年度数据",
+      "summary": "Google Analytics 推出全新功能 Ask Advisor，依托 Gemini 模型提供对话式数据分析与归因诊断，助力用户快速复盘全年业务表现并规划来年策略。这表明数据分析正加速从“手动编写复杂查询”向“自然语言交互洞察”演进。商科、市场营销与数据科学专业的学生应更加注重业务指标理解与提出好问题的能力，而非局限于工具操作。",
       "sourceTitle": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      "sourceUrl": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
     },
     {
-      "id": "auto_20261208_3",
+      "id": "auto_20261209_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "title": "OpenAI 借助 Codex 规模化提升关键软件漏洞的协同响应能力",
+      "summary": "OpenAI 披露其如何利用 Codex 大规模协调关键安全漏洞的应急响应，不仅能跨软件产品快速评估潜在风险，还能在官方补丁发布前自动测试防御方案。AI 正在深度重塑软件安全与运维工作流，显著缩短从发现漏洞到验证修复的周期。计算机与网络安全专业的学生可以重点关注 AI 辅助代码审计与自动化攻防测试，这将成为未来技术岗位的核心竞争力。",
       "sourceTitle": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai"
     },
     {
-      "id": "auto_20261208_4",
+      "id": "auto_20261209_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "Expanding AI access for California’s public servants",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "title": "Perplexity 依托 Codex 与 Daybreak 构建更安全高效的 AI 搜索",
+      "summary": "Perplexity 展示了前沿模型在搜索产品中的双轨落地：用户借助 GPT-6 Astra 和 GPT-6 Sol 处理复杂任务，工程团队则使用 Codex 和 Daybreak 加速开发并筑牢系统安全。这体现出科技团队正形成“前台多模型协同解题、后台 AI 赋能工程研发”的新范式。有志于进入互联网与 AI 行业的学生，应尽早将 AI 编程与安全辅助工具融入日常项目实战。",
       "sourceTitle": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government"
+      "sourceUrl": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
     },
     {
-      "id": "auto_20261208_5",
+      "id": "auto_20261209_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets be...",
+      "title": "《宝可梦 Go》母公司拆分企业推出空间智能模型 Vega，快速重建 3D 现实世界",
+      "summary": "从 Niantic 拆分的空间智能公司 Niantic Spatial 发布 AI 模型 Vega，能以远超以往的速度将普通照片和传感器数据转化为高精度的真实世界 3D 地图。空间计算与现实场景 3D 重建的成本正在被大幅拉低，有望加速机器人导航、自动驾驶与 AR 应用的落地。对具身智能、计算机视觉或数字孪生感兴趣的学生，值得持续关注连接物理与数字空间的基础模型。",
+      "sourceTitle": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+    },
+    {
+      "id": "auto_20261209_6",
+      "tag": "前沿与政策",
+      "color": "cyan",
+      "tab": "frontier",
+      "title": "AI 引发的密码学恐慌：暴露前沿技术传播中的沟通鸿沟",
+      "summary": "《麻省理工科技评论》指出，近期围绕“AI 威胁密码学”的恐慌情绪，暴露出技术界与公众之间长期存在的信息沟通鸿沟。虽然用于保护银行信息与国家机密的密码学正面临新技术变量，但跨界误读往往比技术风险本身更易引发焦虑。这提醒各专业学生，未来既要具备辨别 AI 能力传闻真伪的科学素养，也要重视将复杂技术准确传达给大众的跨学科表达力。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/"
-    },
-    {
-      "id": "auto_20261208_6",
-      "tag": "前沿与政策",
-      "color": "cyan",
-      "tab": "frontier",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he to...",
-      "sourceTitle": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
     }
   ]
 }
