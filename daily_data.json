@@ -1,63 +1,63 @@
 {
-  "updatedAt": "2026年12月10日",
+  "updatedAt": "2026年12月11日",
   "todayDigests": [
     {
-      "id": "auto_20261210_1",
+      "id": "auto_20261211_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "Google AI Ultra 套餐全面支持主流编程智能体",
-      "summary": "Google AI Ultra 订阅现可接入 Gemini 4，并在 Amp、Vercel fx、Hermes Agent、OpenCode 等多款主流编程智能体中调用。这意味着顶尖大模型正深度嵌入实际开发流，编程范式加速向“人机协同生成与调试”演变。对计算机专业及自学编程的学生而言，及早熟悉并掌握 Coding Agent 的工程化调用，已成为求职核心竞争力的关键一环。",
+      "title": "New updates to SynthID Detector",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
       "sourceTitle": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
     },
     {
-      "id": "auto_20261210_2",
+      "id": "auto_20261211_2",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "谷歌联合研发“政策罗盘”AI助手，辅助公共政策预演",
-      "summary": "谷歌正与南非联合设计名为 Policy Compass 的 AI 政策研究助手，帮助政策制定者在草案发布前进行多维效果模拟与推演。这标志着 AI 应用正从文案与检索加速渗透至公共治理、宏观分析等高门槛领域。对于社科、公共管理与法学方向的同学，掌握“AI+政策实证分析”的新型研究工具将成为未来跨界就业的新机遇。",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
       "sourceTitle": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
     },
     {
-      "id": "auto_20261210_3",
+      "id": "auto_20261211_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "OpenAI 联手 Moonshot 升级安全预警，筑牢暴力防范机制",
-      "summary": "OpenAI 与非营利机构 Moonshot 合作强化 ChatGPT 安全护栏，引入对话内动态预警与临时账户暂停等早期干预措施，以预防暴力相关危害。这一举措反映出全球顶尖 AI 厂商对模型伦理与合规风控的重视程度不断升级。AI 安全（AI Safety）、内容合规与伦理治理正在成为大模型生态中迅速崛起且需求紧俏的新职业赛道。",
+      "title": "Investing in San Francisco",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "sourceTitle": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt"
+      "sourceUrl": "https://openai.com/index/investing-in-san-francisco-housing"
     },
     {
-      "id": "auto_20261210_4",
+      "id": "auto_20261211_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "马自达联手 OpenAI：借助 Astra 智能体重塑汽车设计",
-      "summary": "马自达正与 OpenAI 展开合作，将 AI 智能体应用到汽车设计全流程中，辅助碰撞部件仿真、空气动力学优化及前瞻研发。传统重工业正从纯经验驱动全面转向“物理仿真+生成式智能体”融合研发。建议工科与设计类学生主动打破学科壁垒，提前学习将 AI 代理融入 CAD/CAE 等传统工业设计管线的能力。",
+      "title": "Honoring human rights defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
       "sourceTitle": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/mazda-openai-automotive-design-astra"
+      "sourceUrl": "https://openai.com/index/honoring-human-rights-defenders"
     },
     {
-      "id": "auto_20261210_5",
+      "id": "auto_20261211_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "回看“2030 AI 末日论”：当年的悲观预测现在兑现了吗？",
-      "summary": "《麻省理工科技评论》对 2025 年发布的轰动性报告《AI 2027》进行了阶段性复盘，核验其关于 AI 潜在失控与剧烈社会冲击的预测是否如期发生。该回顾提示我们，在面对各类技术焦虑与末日叙事时，更需要保持批判性思维与实证态度。青年学子应学会透过舆论迷雾看清技术演进的真实节奏，把精力聚焦在扎实的技术基本功与长期价值创造上。",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following mont...",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
     },
     {
-      "id": "auto_20261210_6",
+      "id": "auto_20261211_6",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "智能反欺诈不再只是成本防线，正成为金融业务增长催化剂",
-      "summary": "金融平台 Fundwell 的转型案例表明，强大的反欺诈与数字风控系统不仅能够截断资损，更能成为拓展全套数字化商业金融工具的底层信任基石。这一变革重塑了风控部门的定位，使其从被动的“支出成本中心”转变为直接驱动业务规模化的“增长引擎”。对于有志于 Fintech、量化分析和商业数据科学的同学，兼具算法能力与业务合规视野将是极具溢价的职业标签。",
+      "title": "Fraud prevention as a catalyst for growth",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, howe...",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
     }
