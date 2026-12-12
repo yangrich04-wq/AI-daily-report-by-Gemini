@@ -1,65 +1,65 @@
 {
-  "updatedAt": "2026年12月11日",
+  "updatedAt": "2026年12月12日",
   "todayDigests": [
     {
-      "id": "auto_20261211_1",
+      "id": "auto_20261212_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "New updates to SynthID Detector",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "title": "Google SynthID检测器升级，新增Verify AI API",
+      "summary": "Google更新了SynthID检测器以支持检查C2PA内容凭证，并正式推出Verify AI API，进一步提升AI生成内容的溯源与鉴伪能力。这表明数字内容防伪与AI安全合规正成为行业基础设施，未来从事技术开发或内容创作的同学都应关注数字水印与可信内容标准。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
     },
     {
-      "id": "auto_20261211_2",
+      "id": "auto_20261212_2",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "title": "Google Playground全球扩展：支持40多种语言零代码做游戏",
+      "summary": "Google宣布Playground已扩展至30多个新国家和40多种语言，让全球更多用户无需编写代码即可构建并分享网页游戏。无代码工具的普及大幅降低了创意落地的门槛，同学们可以借助此类平台快速验证产品想法，锻炼交互设计与原型开发能力。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
     },
     {
-      "id": "auto_20261211_3",
+      "id": "auto_20261212_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "Investing in San Francisco",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "title": "OpenAI发布新旗舰模型GPT-6.3 Astra",
+      "summary": "OpenAI正式推出全新旗舰模型GPT-6.3 Astra，主打应对最复杂、高难度的专业任务。随着顶级模型在深度推理与复杂工作流上的持续突破，未来学习与求职的竞争力将更体现在拆解难题和高效驾驭前沿AI工具的能力上。",
       "sourceTitle": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/investing-in-san-francisco-housing"
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra"
     },
     {
-      "id": "auto_20261211_4",
+      "id": "auto_20261212_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "Honoring human rights defenders",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "title": "Mozilla借助GPT-6 Cyber三周发现146个Firefox漏洞",
+      "summary": "Mozilla在约三周的测试中使用GPT-6 Cyber成功发现146个Firefox浏览器漏洞，并由工程师对检测结果进行评估和修复审核。这展示了AI在网络安全与软件测试中的实战价值，“AI自动化排查+人类专家把关”正成为研发与安全岗位的新工作流。",
       "sourceTitle": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/honoring-human-rights-defenders"
+      "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security"
     },
     {
-      "id": "auto_20261211_5",
+      "id": "auto_20261212_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following mont...",
+      "title": "为什么“微光软件工厂”才是未来发展方向？",
+      "summary": "文章以1980年代汽车制造业曾重产量而轻精度、导致下线零件仍需返工的历史为喻，探讨了向自动化软件开发演进过程中质量管控的重要性。对计算机及相关专业学生而言，这提醒我们在AI辅助编码时代，系统集成架构能力与工程质量把关依然难以被完全替代。",
+      "sourceTitle": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+    },
+    {
+      "id": "auto_20261212_6",
+      "tag": "前沿与政策",
+      "color": "cyan",
+      "tab": "frontier",
+      "title": "曾预测2030年AI末日的重磅报告，如今进展如何？",
+      "summary": "2025年4月，非营利研究机构AI Futures Project发布了颇具影响力的《AI 2027》报告，详细推演了AI的发展轨迹与风险，媒体近期对其预测兑现情况进行了追踪核查。面对舆论场上层出不穷的AI趋势预测，同学们在规划专业方向和就业路径时，需培养用事实追踪与理性视角辨别技术真实节奏的能力。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
-    },
-    {
-      "id": "auto_20261211_6",
-      "tag": "前沿与政策",
-      "color": "cyan",
-      "tab": "frontier",
-      "title": "Fraud prevention as a catalyst for growth",
-      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, howe...",
-      "sourceTitle": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
     }
   ]
 }
