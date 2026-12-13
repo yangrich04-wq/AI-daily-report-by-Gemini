@@ -1,63 +1,63 @@
 {
-  "updatedAt": "2026年12月12日",
+  "updatedAt": "2026年12月13日",
   "todayDigests": [
     {
-      "id": "auto_20261212_1",
+      "id": "auto_20261213_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "Google SynthID检测器升级，新增Verify AI API",
-      "summary": "Google更新了SynthID检测器以支持检查C2PA内容凭证，并正式推出Verify AI API，进一步提升AI生成内容的溯源与鉴伪能力。这表明数字内容防伪与AI安全合规正成为行业基础设施，未来从事技术开发或内容创作的同学都应关注数字水印与可信内容标准。",
+      "title": "SynthID 检测器迎来重要更新并推出验证 API",
+      "summary": "谷歌升级了 SynthID 检测器以支持核查 C2PA 内容凭证，并正式发布 Verify AI API。这一升级进一步完善了 AI 生成内容的溯源与鉴伪基础设施。对学生而言，了解数字水印与内容认证技术，有助于未来在数字媒体、内容风控与技术合规领域拓展职业视野。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
     },
     {
-      "id": "auto_20261212_2",
+      "id": "auto_20261213_2",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "Google Playground全球扩展：支持40多种语言零代码做游戏",
-      "summary": "Google宣布Playground已扩展至30多个新国家和40多种语言，让全球更多用户无需编写代码即可构建并分享网页游戏。无代码工具的普及大幅降低了创意落地的门槛，同学们可以借助此类平台快速验证产品想法，锻炼交互设计与原型开发能力。",
+      "title": "谷歌无代码游戏工具 Playground 扩展至更多国家与语言",
+      "summary": "谷歌 Playground 现已拓展至 30 多个新国家并支持 40 多种语言，用户无需编写代码即可构建和分享网页游戏。这表明零代码生成工具正在大幅降低数字交互内容的创作门槛。同学们可以利用此类工具快速将创意转化为可演示的原型，锻炼产品思维与跨学科实践能力。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
     },
     {
-      "id": "auto_20261212_3",
+      "id": "auto_20261213_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "OpenAI发布新旗舰模型GPT-6.3 Astra",
-      "summary": "OpenAI正式推出全新旗舰模型GPT-6.3 Astra，主打应对最复杂、高难度的专业任务。随着顶级模型在深度推理与复杂工作流上的持续突破，未来学习与求职的竞争力将更体现在拆解难题和高效驾驭前沿AI工具的能力上。",
+      "title": "OpenAI 推出全新旗舰模型 GPT-6.3 Astra",
+      "summary": "OpenAI 正式发布全新旗舰模型 GPT-6.3 Astra，主打应对高难度、高复杂度的专业工作任务。前沿模型在深度推理与复杂工作流上的能力正在持续跃升。建议学生在科研探索与日常学习中善用顶尖模型辅助攻坚，同时着重培养自身提出关键问题与验证结果的能力。",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra"
     },
     {
-      "id": "auto_20261212_4",
+      "id": "auto_20261213_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "Mozilla借助GPT-6 Cyber三周发现146个Firefox漏洞",
-      "summary": "Mozilla在约三周的测试中使用GPT-6 Cyber成功发现146个Firefox浏览器漏洞，并由工程师对检测结果进行评估和修复审核。这展示了AI在网络安全与软件测试中的实战价值，“AI自动化排查+人类专家把关”正成为研发与安全岗位的新工作流。",
+      "title": "Mozilla 借助 GPT-6 Cyber 发现 146 个火狐浏览器漏洞",
+      "summary": "Mozilla 在约三周的测试中利用 GPT-6 Cyber 成功挖掘出 146 个火狐浏览器漏洞，并由工程师对结果进行评估和修复审核。这一实践展现了软件安全领域“AI 高效扫描 + 人类专家把关”的协同新范式。对于计算机及网络安全专业的学生而言，掌握 AI 辅助代码审计与漏洞分析正成为重要的就业竞争力。",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security"
     },
     {
-      "id": "auto_20261212_5",
+      "id": "auto_20261213_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "为什么“微光软件工厂”才是未来发展方向？",
-      "summary": "文章以1980年代汽车制造业曾重产量而轻精度、导致下线零件仍需返工的历史为喻，探讨了向自动化软件开发演进过程中质量管控的重要性。对计算机及相关专业学生而言，这提醒我们在AI辅助编码时代，系统集成架构能力与工程质量把关依然难以被完全替代。",
+      "title": "为什么“微光软件工厂”代表了未来的发展方向",
+      "summary": "文章以早期汽车制造业缺乏精密装配为例，探讨了软件工程正从粗放开发向高度自动化、但仍保留人工关键监督的“微光软件工厂”演进。这意味着未来的代码生产将更加注重系统化标准与端到端质量协同。同学们在学习编程时，除了掌握具体语法，更应重视系统架构设计与自动化工程思维的培养。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
     },
     {
-      "id": "auto_20261212_6",
+      "id": "auto_20261213_6",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "曾预测2030年AI末日的重磅报告，如今进展如何？",
-      "summary": "2025年4月，非营利研究机构AI Futures Project发布了颇具影响力的《AI 2027》报告，详细推演了AI的发展轨迹与风险，媒体近期对其预测兑现情况进行了追踪核查。面对舆论场上层出不穷的AI趋势预测，同学们在规划专业方向和就业路径时，需培养用事实追踪与理性视角辨别技术真实节奏的能力。",
+      "title": "曾预测 2030 年 AI 危机的重磅报告，如今是否按预期发展？",
+      "summary": "非营利研究机构 AI Futures Project 曾于 2025 年发布极具影响力的《AI 2027》报告，详细预测了 AI 的演进轨迹与潜在危机，本文对其后续现实进展进行了核查比对。在技术快速迭代的背景下，理性对照真实进度与预测假设正变得尤为重要。学生在规划个人学业与职业方向时，应保持审慎客观的判断力，既要紧跟技术浪潮，也可关注 AI 安全与治理等长期赛道。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
     }
