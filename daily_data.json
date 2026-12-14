@@ -1,65 +1,65 @@
 {
-  "updatedAt": "2026年12月13日",
+  "updatedAt": "2026年12月14日",
   "todayDigests": [
     {
-      "id": "auto_20261213_1",
+      "id": "auto_20261214_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "SynthID 检测器迎来重要更新并推出验证 API",
-      "summary": "谷歌升级了 SynthID 检测器以支持核查 C2PA 内容凭证，并正式发布 Verify AI API。这一升级进一步完善了 AI 生成内容的溯源与鉴伪基础设施。对学生而言，了解数字水印与内容认证技术，有助于未来在数字媒体、内容风控与技术合规领域拓展职业视野。",
+      "title": "New updates to SynthID Detector",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
     },
     {
-      "id": "auto_20261213_2",
+      "id": "auto_20261214_2",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "谷歌无代码游戏工具 Playground 扩展至更多国家与语言",
-      "summary": "谷歌 Playground 现已拓展至 30 多个新国家并支持 40 多种语言，用户无需编写代码即可构建和分享网页游戏。这表明零代码生成工具正在大幅降低数字交互内容的创作门槛。同学们可以利用此类工具快速将创意转化为可演示的原型，锻炼产品思维与跨学科实践能力。",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
     },
     {
-      "id": "auto_20261213_3",
+      "id": "auto_20261214_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "OpenAI 推出全新旗舰模型 GPT-6.3 Astra",
-      "summary": "OpenAI 正式发布全新旗舰模型 GPT-6.3 Astra，主打应对高难度、高复杂度的专业工作任务。前沿模型在深度推理与复杂工作流上的能力正在持续跃升。建议学生在科研探索与日常学习中善用顶尖模型辅助攻坚，同时着重培养自身提出关键问题与验证结果的能力。",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra"
     },
     {
-      "id": "auto_20261213_4",
+      "id": "auto_20261214_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "Mozilla 借助 GPT-6 Cyber 发现 146 个火狐浏览器漏洞",
-      "summary": "Mozilla 在约三周的测试中利用 GPT-6 Cyber 成功挖掘出 146 个火狐浏览器漏洞，并由工程师对结果进行评估和修复审核。这一实践展现了软件安全领域“AI 高效扫描 + 人类专家把关”的协同新范式。对于计算机及网络安全专业的学生而言，掌握 AI 辅助代码审计与漏洞分析正成为重要的就业竞争力。",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security"
     },
     {
-      "id": "auto_20261213_5",
+      "id": "auto_20261214_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "为什么“微光软件工厂”代表了未来的发展方向",
-      "summary": "文章以早期汽车制造业缺乏精密装配为例，探讨了软件工程正从粗放开发向高度自动化、但仍保留人工关键监督的“微光软件工厂”演进。这意味着未来的代码生产将更加注重系统化标准与端到端质量协同。同学们在学习编程时，除了掌握具体语法，更应重视系统架构设计与自动化工程思维的培养。",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: ...",
       "sourceTitle": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+      "sourceUrl": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
     },
     {
-      "id": "auto_20261213_6",
+      "id": "auto_20261214_6",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "曾预测 2030 年 AI 危机的重磅报告，如今是否按预期发展？",
-      "summary": "非营利研究机构 AI Futures Project 曾于 2025 年发布极具影响力的《AI 2027》报告，详细预测了 AI 的演进轨迹与潜在危机，本文对其后续现实进展进行了核查比对。在技术快速迭代的背景下，理性对照真实进度与预测假设正变得尤为重要。学生在规划个人学业与职业方向时，应保持审慎客观的判断力，既要紧跟技术浪潮，也可关注 AI 安全与治理等长期赛道。",
+      "title": "Why dim software factories are the way forward",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a ...",
       "sourceTitle": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+      "sourceUrl": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
     }
   ]
 }
