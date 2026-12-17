@@ -1,65 +1,65 @@
 {
-  "updatedAt": "2026年12月16日",
+  "updatedAt": "2026年12月17日",
   "todayDigests": [
     {
-      "id": "auto_20261216_1",
+      "id": "auto_20261217_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "A more helpful creative agent in Google Flow",
-      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "title": "谷歌推出 Gemini Titanium，提升前沿网络防御能力",
+      "summary": "谷歌发布了专为网络安全打造的领先大模型 Gemini Titanium，在前沿网络防御任务中展现出顶尖性能。这意味着 AI 正在深度重构信息安全攻防体系，自动化漏洞检测与防御正成为新常态。对于计算机与网安专业的同学而言，学习如何将大模型能力融入安全工程实践，将成为未来求职的重要加分项。",
+      "sourceTitle": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "id": "auto_20261217_2",
+      "tag": "Google AI 动态",
+      "color": "indigo",
+      "tab": "capability",
+      "title": "Google Flow 创意智能体升级，支持一站式生成多镜头视频",
+      "summary": "谷歌面向 AI Ultra 用户开启了 Google Flow 创意智能体的实验性预览，它能在同一工作区中直接将创意简报转化为完整的多镜头成片。这标志着生成式 AI 正从单点素材生成迈向端到端的自动化工作流整合。传媒、设计及创意类专业的同学可以借此提升视觉叙事与项目落地效率，把更多精力聚焦于核心创意构思。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
     },
     {
-      "id": "auto_20261216_2",
-      "tag": "Google AI 动态",
-      "color": "indigo",
-      "tab": "capability",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-      "sourceTitle": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
-    },
-    {
-      "id": "auto_20261216_3",
+      "id": "auto_20261217_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "title": "德国电信携手 OpenAI，在通话中实现实时 AI 翻译",
+      "summary": "德国电信正借助 OpenAI 模型与 Codex，将实时 AI 翻译功能直接集成到日常电话通话中，以消除跨语言沟通障碍。这种将基础模型无缝嵌入传统通信基础设施的实践，正在加速传统行业的数字化服务创新。对学习外语、通信工程或软件开发的同学来说，具备跨文化协作意识与 AI 应用集成能力将更具职场竞争力。",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
     },
     {
-      "id": "auto_20261216_4",
+      "id": "auto_20261217_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "Dynamic Weird Machine Programming",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "title": "金融科技公司 Brex 试点 Daybreak，加速应用安全审查",
+      "summary": "金融科技公司 Brex 正在应用安全领域测试 Daybreak，其信任负责人分享了团队在早期审查中如何高效排列安全警报优先级的经验。借助 AI 辅助筛选高频告警，安全工程师能从繁琐的常规排查中解放出来，专注于高风险漏洞处置。这提示相关专业同学在学习安全技术时，应注重培养工程化思维与人机协同的研判能力。",
       "sourceTitle": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming"
+      "sourceUrl": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews"
     },
     {
-      "id": "auto_20261216_5",
+      "id": "auto_20261217_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will wa...",
+      "title": "最新数据证实：自动化机器人流量已超越人类，接管互联网",
+      "summary": "最新年度报告显示，互联网上的自动化机器人数量首次超过了真实人类用户，网络在看似热闹的同时也愈发显得“空虚”。随着大量自动化脚本与 AI 代理涌入，互联网的流量结构与信息生态正在经历深刻重塑。同学们在日常检索学术资料或准备从事内容运营、风控相关工作时，更需练就辨别信息真伪与应对机器流量的核心素养。",
       "sourceTitle": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+      "sourceUrl": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
     },
     {
-      "id": "auto_20261216_6",
+      "id": "auto_20261217_6",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "We might be easier to clone than we think",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-ret...",
+      "title": "告别单纯“云优先”：面向 AI 时代重构企业 IT 基础设施",
+      "summary": "过去 15 年间“云优先”一直是企业 IT 架构的主流默认选项，但如今技术管理者正针对 AI 算力需求重新审视这一策略。面对大模型训练与推理带来的高昂成本及数据合规挑战，混合云与本地化部署的灵活架构正受到更多重视。有意向投身云计算、运维或企业架构设计的同学，需要及时拓展对异构算力调度与混合架构的系统性认知。",
       "sourceTitle": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/"
+      "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
     }
   ]
 }
