@@ -1,63 +1,63 @@
 {
-  "updatedAt": "2026年12月18日",
+  "updatedAt": "2026年12月19日",
   "todayDigests": [
     {
-      "id": "auto_20261218_1",
+      "id": "auto_20261219_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "谷歌推出生物医药专用模型 EmbeddingGemma",
-      "summary": "谷歌发布了专为生物医药领域打造的开源嵌入模型 EmbeddingGemma，支持跨文本、医学图像及单细胞数据的私有多模态检索与分类。这一成果标志着 AI 在生命科学垂直场景的深度下沉。对于生物信息、医学及计算生物学方向的学生，掌握多模态生物特征嵌入技术将成为未来科研与医药研发岗位的重要加分项。",
+      "title": "谷歌2026年度回顾：迈向智能体时代的研究突破",
+      "summary": "谷歌回顾了2026年在AI领域的核心进展，重点展示了推动“智能体（Agent）时代”到来的技术突破如何重塑人们的工作、创作与问题解决方式。对学生而言，这意味着未来学习与就业的重点正从单一工具使用转向与AI智能体协同工作，培养跨学科问题拆解与人机协作能力将更具竞争力。",
+      "sourceTitle": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+    },
+    {
+      "id": "auto_20261219_2",
+      "tag": "Google AI 动态",
+      "color": "indigo",
+      "tab": "capability",
+      "title": "谷歌发布生物医学专用多模态模型EmbeddingGemma",
+      "summary": "谷歌推出面向生物医学领域的EmbeddingGemma模型，支持在保护隐私的前提下，对文本、医学图像及单细胞数据进行多模态检索与分类。这体现了AI正加速向垂直科研领域下沉，生信、医学及数据科学相关专业的学生可重点关注多模态表征技术与领域大模型的应用实践。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
     },
     {
-      "id": "auto_20261218_2",
-      "tag": "Google AI 动态",
-      "color": "indigo",
-      "tab": "capability",
-      "title": "谷歌财经 iOS 版独立 App 上线，集成实时数据与 AI 洞察",
-      "summary": "谷歌正式在 iOS 平台推出全新的 Google Finance 应用，集成实时投资组合追踪与即时 AI 市场洞察功能。AI 正在深度重塑个人金融与投研工具的使用门槛。财经与商科同学应尽早熟悉这类智能化分析工具，培养借助 AI 提取核心信息和辅助决策的实战能力。",
-      "sourceTitle": "Google AI Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
-    },
-    {
-      "id": "auto_20261218_3",
+      "id": "auto_20261219_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "OpenAI 发布全球选举报告：评估 ChatGPT 信息治理与防滥用成效",
-      "summary": "OpenAI 复盘了 ChatGPT 在全球选举期间帮助选民获取可靠信息的表现，并总结了打击模型滥用和防护选举系统的具体措施。这反映出大模型时代对内容真实性和安全合规的极高要求。关注 AI 治理、大模型对齐与信息安全的学生，将在未来的科技合规与风控研发领域迎来广阔就业空间。",
+      "title": "保持人类在环：OpenAI评估智能体辅助科研中的人类监督能力",
+      "summary": "OpenAI对智能体参与AI科研时的人类监督效能展开量化评估，追踪Codex在设计实验过程中的自主决策以及科研人员识别这些决策的频率。这提示未来的科研与工程岗位不仅需要会用AI写代码、跑实验，更要求具备敏锐的审校与把关能力，确保AI推理过程的透明与可控。",
       "sourceTitle": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/global-post-election-report"
+      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
-      "id": "auto_20261218_4",
+      "id": "auto_20261219_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "新锐品牌 PerfectTed 借助 OpenAI 工具链驱动全球化扩张",
-      "summary": "抹茶消费品牌 PerfectTed 全面结合 ChatGPT、Codex 与 OpenAI API，实现了创意释放与工作流自动化，有效赋能小团队完成全球化扩张。这展现了生成式 AI 正在成为中小企业降本增效的核心驱动力。各专业学生都应主动将大模型融入日常学习与项目协作，培养人机协同解决业务问题的实操经验。",
+      "title": "OpenAI揭秘：如何在ChatGPT中构建智能交互界面",
+      "summary": "OpenAI分享了ChatGPT智能UI的底层架构，通过全新的响应格式、服务端编译器、客户端运行时与平台原生渲染器，突破了纯文本对话的交互局限。对于计算机与设计类学生而言，生成式UI与前后端全栈融合正成为热门方向，理解AI与原生界面的协同架构将为未来求职增添重要筹码。",
       "sourceTitle": "OpenAI News",
-      "sourceUrl": "https://openai.com/business/customer-stories/perfectted"
+      "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui"
     },
     {
-      "id": "auto_20261218_5",
+      "id": "auto_20261219_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "十张图透视 2026 年 AI 关键演进：从自主进化到安全挑战",
-      "summary": "《麻省理工科技评论》用十张图表总结了 2026 年 AI 的跨越式发展，模型不仅在解决高等数学难题上取得突破，更展现出自我优化的潜力，但同时也带来了更复杂的网络安全攻防问题。技术爆发正在加速重塑各行业底层逻辑。学生需夯实数学与算法基础，同时保持对网络安全与前沿伦理的跨学科敏锐度。",
+      "title": "十张图读懂2026年AI领域的关键变局",
+      "summary": "《麻省理工科技评论》通过十张图表盘点2026年AI的剧烈演变：AI既在攻克顶尖数学难题、实现自我迭代优化，也被用于发动大规模网络攻击，AI热潮仍在持续演进。同学们在积极拥抱AI赋能高阶数理与科研学习的同时，也需重视AI安全与伦理边界，相关安全防护与合规领域正迎来巨大人才缺口。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
     },
     {
-      "id": "auto_20261218_6",
+      "id": "auto_20261219_6",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "最新数据确认：网络 Bot 流量历史上首次超过人类",
-      "summary": "最新年度审查数据显示，互联网上的自动化 Bot 流量首次超越了人类用户，网络正变得空前繁忙却由机器主导。这一生态拐点对数据质量、数字营销与网络安全防御带来了严峻挑战。计算机与数据科学方向的同学，应重点关注合成数据甄别、机器人检测以及高价值真实数据清洗等新兴技能领域。",
+      "title": "数据实锤：机器人流量已正式接管互联网",
+      "summary": "最新年度报告显示，互联网上的机器人（Bot）数量首次超越人类用户，网络表面看似空前热闹，实则充斥着大量自动化流量与AI生成内容。在这样的信息生态下，大学生更需锤炼信息甄别与独立思考能力；未来在内容审核、反欺诈及可信数字身份等领域，也将涌现出更多新的职业机会。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
     }
