@@ -1,63 +1,63 @@
 {
-  "updatedAt": "2026年12月19日",
+  "updatedAt": "2026年12月20日",
   "todayDigests": [
     {
-      "id": "auto_20261219_1",
+      "id": "auto_20261220_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "谷歌2026年度回顾：迈向智能体时代的研究突破",
-      "summary": "谷歌回顾了2026年在AI领域的核心进展，重点展示了推动“智能体（Agent）时代”到来的技术突破如何重塑人们的工作、创作与问题解决方式。对学生而言，这意味着未来学习与就业的重点正从单一工具使用转向与AI智能体协同工作，培养跨学科问题拆解与人机协作能力将更具竞争力。",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
     },
     {
-      "id": "auto_20261219_2",
+      "id": "auto_20261220_2",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "谷歌发布生物医学专用多模态模型EmbeddingGemma",
-      "summary": "谷歌推出面向生物医学领域的EmbeddingGemma模型，支持在保护隐私的前提下，对文本、医学图像及单细胞数据进行多模态检索与分类。这体现了AI正加速向垂直科研领域下沉，生信、医学及数据科学相关专业的学生可重点关注多模态表征技术与领域大模型的应用实践。",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
     },
     {
-      "id": "auto_20261219_3",
+      "id": "auto_20261220_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "保持人类在环：OpenAI评估智能体辅助科研中的人类监督能力",
-      "summary": "OpenAI对智能体参与AI科研时的人类监督效能展开量化评估，追踪Codex在设计实验过程中的自主决策以及科研人员识别这些决策的频率。这提示未来的科研与工程岗位不仅需要会用AI写代码、跑实验，更要求具备敏锐的审校与把关能力，确保AI推理过程的透明与可控。",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
-      "id": "auto_20261219_4",
+      "id": "auto_20261220_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "OpenAI揭秘：如何在ChatGPT中构建智能交互界面",
-      "summary": "OpenAI分享了ChatGPT智能UI的底层架构，通过全新的响应格式、服务端编译器、客户端运行时与平台原生渲染器，突破了纯文本对话的交互局限。对于计算机与设计类学生而言，生成式UI与前后端全栈融合正成为热门方向，理解AI与原生界面的协同架构将为未来求职增添重要筹码。",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui"
     },
     {
-      "id": "auto_20261219_5",
+      "id": "auto_20261220_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "十张图读懂2026年AI领域的关键变局",
-      "summary": "《麻省理工科技评论》通过十张图表盘点2026年AI的剧烈演变：AI既在攻克顶尖数学难题、实现自我迭代优化，也被用于发动大规模网络攻击，AI热潮仍在持续演进。同学们在积极拥抱AI赋能高阶数理与科研学习的同时，也需重视AI安全与伦理边界，相关安全防护与合规领域正迎来巨大人才缺口。",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom conti...",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
     },
     {
-      "id": "auto_20261219_6",
+      "id": "auto_20261220_6",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "数据实锤：机器人流量已正式接管互联网",
-      "summary": "最新年度报告显示，互联网上的机器人（Bot）数量首次超越人类用户，网络表面看似空前热闹，实则充斥着大量自动化流量与AI生成内容。在这样的信息生态下，大学生更需锤炼信息甄别与独立思考能力；未来在内容审核、反欺诈及可信数字身份等领域，也将涌现出更多新的职业机会。",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pu...",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
     }
