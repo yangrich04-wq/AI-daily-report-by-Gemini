@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026年12月20日",
+  "updatedAt": "2026年12月21日",
   "todayDigests": [
     {
-      "id": "auto_20261220_1",
+      "id": "auto_20261221_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
@@ -12,7 +12,7 @@
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
     },
     {
-      "id": "auto_20261220_2",
+      "id": "auto_20261221_2",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
@@ -22,7 +22,7 @@
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
     },
     {
-      "id": "auto_20261220_3",
+      "id": "auto_20261221_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
@@ -32,7 +32,7 @@
       "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research"
     },
     {
-      "id": "auto_20261220_4",
+      "id": "auto_20261221_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
@@ -42,7 +42,7 @@
       "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui"
     },
     {
-      "id": "auto_20261220_5",
+      "id": "auto_20261221_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
@@ -52,7 +52,7 @@
       "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
     },
     {
-      "id": "auto_20261220_6",
+      "id": "auto_20261221_6",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
