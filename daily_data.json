@@ -1,65 +1,65 @@
 {
-  "updatedAt": "2026年12月21日",
+  "updatedAt": "2026年12月22日",
   "todayDigests": [
     {
-      "id": "auto_20261221_1",
+      "id": "auto_20261222_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "title": "2026年最实用的70个Google AI技巧与提示词",
+      "summary": "谷歌汇总了2026年针对Gemini、Gemini Notebook、搜索AI模式及Google相册等产品的70个高频实用技巧与提示词。核心变化在于AI工具正深度融入日常搜索、信息整理与多模态内容处理中。对同学们而言，熟练掌握不同场景下的提示词用法，将大幅提升文献阅读、笔记归纳和个人项目产出的效率。",
+      "sourceTitle": "Google AI Blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+    },
+    {
+      "id": "auto_20261222_2",
+      "tag": "Google AI 动态",
+      "color": "indigo",
+      "tab": "capability",
+      "title": "谷歌2026年度回顾：迈向智能体（Agent）时代的研究突破",
+      "summary": "谷歌回顾了2026年在AI研究领域的年度突破，重点聚焦于“智能体（Agent）时代”的技术演进，重塑了人们工作、创作与解决复杂问题的方式。AI正从单一的问答工具向能够辅助规划并解决复杂任务的智能体加速演进。同学们在学习中可多关注AI Agent的工作流应用，这将成为未来职场中极具竞争力的核心技能。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
     },
     {
-      "id": "auto_20261221_2",
-      "tag": "Google AI 动态",
-      "color": "indigo",
-      "tab": "capability",
-      "title": "Introducing EmbeddingGemma for Biomedicine",
-      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-      "sourceTitle": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
-    },
-    {
-      "id": "auto_20261221_3",
+      "id": "auto_20261222_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "title": "OpenAI推出Voyager计划：开放前沿能力攻克长期难题",
+      "summary": "OpenAI正式推出Voyager新项目，旨在向企业和科研人员开放下一代跃迁级AI能力，以解决长期悬而未决的难题并取得以往难以实现的成果。这表明顶尖大模型能力正加速向高难度科研一线与专业产业场景下沉。对有志于学术研究或硬科技就业的同学来说，学会借助前沿AI突破传统研究瓶颈，将成为未来的重要优势。",
       "sourceTitle": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research"
+      "sourceUrl": "https://openai.com/index/voyager"
     },
     {
-      "id": "auto_20261221_4",
+      "id": "auto_20261222_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "title": "GPT-Ada助力物理学家在数十年未解难题上取得进展",
+      "summary": "在两篇最新预印本论文中，物理学家展示了GPT-Ada如何协助他们对加速膨胀的宇宙进行建模，并向实时模拟粒子物理“标准模型”迈出关键一步。AI已在基础科学领域展现出强大的辅助推演与复杂系统建模能力。这启发理工科同学在夯实基础学科功底的同时，积极探索“AI+科学计算”的交叉研究与就业方向。",
       "sourceTitle": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui"
+      "sourceUrl": "https://openai.com/index/gpt-ada-physics"
     },
     {
-      "id": "auto_20261221_5",
+      "id": "auto_20261222_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "These 10 charts show what changed in AI in 2026",
-      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom conti...",
+      "title": "生物学家为何预感AI变革的“清算时刻”即将到来？",
+      "summary": "近日Anthropic发布了超过250项尚未被证实的科学猜想，引发了生物学界对AI带来深远冲击的强烈预感。核心变化在于AI正从辅助处理数据迈向直接生成科研假设，正在重塑传统的生命科学研究范式。对生物及相关交叉学科的同学而言，未来除了实验技能，更需培养甄别与验证AI生成假设的科学批判能力。",
+      "sourceTitle": "MIT Technology Review",
+      "sourceUrl": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+    },
+    {
+      "id": "auto_20261222_6",
+      "tag": "前沿与政策",
+      "color": "cyan",
+      "tab": "frontier",
+      "title": "10张图表全景回顾：2026年AI领域发生了哪些巨变",
+      "summary": "2026年AI发展极其迅猛，既在解决顶尖数学难题甚至实现自我改进方面取得突破，也被用于在全球发起大规模网络攻击，AI热潮仍在持续。技术能力的快速跃升正同步放大其赋能科研的价值与潜在安全隐患。这也提醒同学们在把握AI就业红利的同时，需重视网络安全、AI伦理与风险防范等复合型能力。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
-    },
-    {
-      "id": "auto_20261221_6",
-      "tag": "前沿与政策",
-      "color": "cyan",
-      "tab": "frontier",
-      "title": "Bots have taken over the internet. The data confirms it",
-      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pu...",
-      "sourceTitle": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
     }
   ]
 }
