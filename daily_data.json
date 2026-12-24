@@ -1,65 +1,65 @@
 {
-  "updatedAt": "2026年12月23日",
+  "updatedAt": "2026年12月24日",
   "todayDigests": [
     {
-      "id": "auto_20261223_1",
+      "id": "auto_20261224_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "盘点2026：谷歌精选70个最实用的AI技巧与提示词",
-      "summary": "谷歌总结了2026年在Gemini、Notebook、搜索及相册等全系产品中最实用的Prompt与操作技巧。掌握这些AI原生工具的使用方法，能极大提升日常学习研讨与课题资料整理的效率。建议学生主动将这些提示词融入日常学习工作流，全面提升个人数字生产力。",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
     },
     {
-      "id": "auto_20261223_2",
+      "id": "auto_20261224_2",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "谷歌2026年度回顾：智能体（Agentic）时代的研究突破",
-      "summary": "谷歌盘点了过去一年在AI智能体领域的突破性进展，展现了AI如何深度重塑工作、创作与复杂问题解决模式。随着AI从单纯的对话辅助转向具备自主规划能力的Agent，掌握“与智能体协作”正成为未来职场的核心技能。对计算机及相关专业的学生而言，深入了解Agent架构将是把握未来技术红利的重要方向。",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
     },
     {
-      "id": "auto_20261223_3",
+      "id": "auto_20261224_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "搭载GPT-6.3 Astra，金融版ChatGPT迎来重磅升级",
-      "summary": "OpenAI面向金融行业推出了搭载GPT-6.3 Astra的全新ChatGPT，显著增强了金融推理、数据检索与公司筛选能力。这一升级标志着通用大模型在垂直领域的深度专业化，商业与金融专业学生需及早适应AI赋能的数据分析工具，培养不可替代的高阶洞察与决策能力。",
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "sourceTitle": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates"
+      "sourceUrl": "https://openai.com/index/animating-worlds"
     },
     {
-      "id": "auto_20261223_4",
+      "id": "auto_20261224_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "OpenAI公布安全评估体系更新：如何把控模型训练风险",
-      "summary": "OpenAI详解了用于决定是否启动或暂停模型训练的“安全评估案例”（Safety Cases），涵盖对齐、可控性与持续监控等关键环节。这表明随着模型能力快速演进，AI安全与伦理治理已成为前沿科技公司的核心考量。对于关注AI研发与科技政策的学生来说，AI对齐与安全方向将迎来持续的人才需求。",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "sourceTitle": "OpenAI News",
-      "sourceUrl": "https://openai.com/index/openai-safety-cases-update"
+      "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1"
     },
     {
-      "id": "auto_20261223_5",
+      "id": "auto_20261224_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "AI重塑科学研究：解答科学AI化面临的5大终极追问",
-      "summary": "文章回顾了自主科研机器人（如Adam）的发展，深入探讨了AI融入科学发现全流程引发的关键思考。AI正在全面改变从实验设计到假设验证的科研范式，理工科学生应积极拥抱“AI for Science”新趋势。学会利用AI工具加速学术探索，将成为未来科研人才的核心竞争优势。",
+      "title": "See the data behind our investigation of deaths at the border",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data...",
       "sourceTitle": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+      "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
     },
     {
-      "id": "auto_20261223_6",
+      "id": "auto_20261224_6",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "生物学家为何预感AI将带来行业大变革？",
-      "summary": "Anthropic近期发布了250多个由AI提出的科学猜想，引发了生物学界对技术颠覆的深刻探讨。AI不再只是数据处理的辅助工具，更开始具备提出前沿科学假设的能力。这对生物与交叉学科的同学提出了新要求：跨学科掌握AI技术，将是未来脱颖而出的关键 key因素。",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t...",
+      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had ...",
       "sourceTitle": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+      "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
     }
   ]
 }
