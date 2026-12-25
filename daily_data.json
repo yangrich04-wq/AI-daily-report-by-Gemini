@@ -1,65 +1,65 @@
 {
-  "updatedAt": "2026年12月24日",
+  "updatedAt": "2026年12月25日",
   "todayDigests": [
     {
-      "id": "auto_20261224_1",
+      "id": "auto_20261225_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "title": "Google 2026年度70个最实用AI技巧与提示词盘点",
+      "summary": "Google总结了2026年涵盖Gemini、Gemini Notebook、搜索AI模式及Google相册等产品的70个高效提示词与使用技巧。这不仅能帮助同学们在日常文献整理、笔记总结和信息检索中大幅提升学习效率，也体现了熟练运用多模态AI工具已成为未来职场的基础核心能力。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
     },
     {
-      "id": "auto_20261224_2",
+      "id": "auto_20261225_2",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "title": "Google 2026年度回顾：迈向智能体时代的研究突破",
+      "summary": "Google回顾了2026年在智能体（Agent）时代的科研突破，展示了AI如何重塑人类工作、创作与解决复杂问题的方式。随着AI从单纯的对话工具向自主执行任务的智能体演进，未来的学习与就业将更看重学生定义问题、拆解任务以及指挥AI协同工作的能力。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
     },
     {
-      "id": "auto_20261224_3",
+      "id": "auto_20261225_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "Animating worlds",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "title": "让世界动起来：AI助力艺术家打造完全可编辑的动画",
+      "summary": "OpenAI深入展示了艺术家如何借助AI生成并精细调整完全可编辑的动画作品。核心变化在于AI正从“抽卡式”生成转向高可控性、支持逐层修改的专业创作辅助，为数字媒体、设计及影视相关专业的学生提供了全新的技术路径与就业竞争力方向。",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/animating-worlds"
     },
     {
-      "id": "auto_20261224_4",
+      "id": "auto_20261225_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "A Sonnet for Another Machine",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "title": "致另一台机器的十四行诗：探究AI智能体团队的涌现行为",
+      "summary": "OpenAI针对AI智能体团队展开研究，发现多个智能体在协作过程中会涌现出意料之外的创造性与社交行为，并探讨了这对AI对齐与可控性的深远影响。对于计算机、AI安全及交叉学科的同学而言，多智能体交互机制与治理正成为前沿研究和未来高潜力就业的重要赛道。",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1"
     },
     {
-      "id": "auto_20261224_5",
+      "id": "auto_20261225_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "See the data behind our investigation of deaths at the border",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data...",
+      "title": "AI正引发强烈的“未来冲击”",
+      "summary": "约翰·霍普金斯大学历史学教授路易斯·海曼在休假陪伴孩子时，Anthropic的AI工具Claude在后台替他完成了工作，这一真实案例折射出AI技术迭代带来的强烈“未来冲击”。面对AI大幅接管常规脑力劳动的趋势，同学们不仅需要学会利用AI解放时间、提升研究产出，更要思考如何培养难以被算法替代的批判性思维与人文洞察力。",
       "sourceTitle": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
+      "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
     },
     {
-      "id": "auto_20261224_6",
+      "id": "auto_20261225_6",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t...",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had ...",
+      "title": "美墨边境死亡事件调查背后的数据公开",
+      "summary": "《麻省理工科技评论》公开了其关于美墨边境死亡事件的调查数据集，探讨为何在部署了全美最先进监控技术的区域仍频发悲剧。这项调查凸显了技术伦理与现实社会治理之间的复杂张力，也启示数据科学、新闻传播及公共政策专业的同学在学习技术的同时，要重视数据实证分析能力与科技伦理意识。",
       "sourceTitle": "MIT Technology Review",
-      "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/"
+      "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
     }
   ]
 }
