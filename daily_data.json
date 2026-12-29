@@ -1,63 +1,63 @@
 {
-  "updatedAt": "2026年12月28日",
+  "updatedAt": "2026年12月29日",
   "todayDigests": [
     {
-      "id": "auto_20261228_1",
+      "id": "auto_20261229_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "title": "借助Google搜索践行2027新年计划的6个高效技巧",
+      "summary": "Google搜索整合了AI模式、实时对话与预测功能，全方位协助用户制定与执行2027新年目标。这一变化体现了AI工具在日常规划中的深远作用，掌握AI协同规划能显著提升学生的学习效率与自律能力。",
+      "sourceTitle": "Google AI Blog",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+    },
+    {
+      "id": "auto_20261229_2",
+      "tag": "Google AI 动态",
+      "color": "indigo",
+      "tab": "capability",
+      "title": "盘点2026年Google最实用的70个AI使用技巧与提示词",
+      "summary": "Google盘点了2026年针对Gemini及相关产品最实用的70个AI技巧与提示词指南。熟练掌握提示词工程（Prompt Engineering）已成为现代学生必备的通用技能，能大幅赋能学术研究与日常工作效率。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
     },
     {
-      "id": "auto_20261228_2",
-      "tag": "Google AI 动态",
-      "color": "indigo",
-      "tab": "capability",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "sourceTitle": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
-    },
-    {
-      "id": "auto_20261228_3",
+      "id": "auto_20261229_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "Animating worlds",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "title": "赋能动画制作：OpenAI展示生成式AI创作者前沿进展",
+      "summary": "OpenAI展示了艺术创作者如何利用AI生成并精细调整可深度编辑的动画内容。生成式AI正在深刻重塑影视与动画制作流程，相关专业的学生应注重提升人机协作与审美指导等核心竞争力。",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/animating-worlds"
     },
     {
-      "id": "auto_20261228_4",
+      "id": "auto_20261229_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "A Sonnet for Another Machine",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "title": "给机器的十四行诗：OpenAI揭示AI Agent团队的自发涌现行为",
+      "summary": "OpenAI探究了多智能体（AI Agent）协作团队中涌现出的意外创造力与社交行为，并探讨其对AI安全对齐的影响。多智能体协作与AI安全伦理已成为前沿方向，为计算机及相关学科学生提供了极具前景的技术研发与学术研究路径。",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1"
     },
     {
-      "id": "auto_20261228_5",
+      "id": "auto_20261229_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "AI is giving people an extreme case of future shock",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau...",
+      "title": "AI迭代加速引发“未来冲击”：技术焦虑背后的社会思考",
+      "summary": "文章通过大学教授体验智能工具的视角，剖析了人工智能飞速发展给人类社会带来的“未来冲击”与心理焦虑。面对技术迭代对就业市场的冲击，学生应积极培养跨学科综合素养与适应力，学会利用AI加速自身成长而非被技术裹挟。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
     },
     {
-      "id": "auto_20261228_6",
+      "id": "auto_20261229_6",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "See the data behind our investigation of deaths at the border",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data...",
+      "title": "麻省理工科技评论公开边境监控与事件调查数据集",
+      "summary": "《麻省理工科技评论》公开了关于高级监控技术与边境安全调查背后的完整数据集。该研究突出了数据分析与技术伦理在深度调查中的重要性，对数据科学、新闻传播与法学专业的学生具有极高的实践参考价值。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
     }
