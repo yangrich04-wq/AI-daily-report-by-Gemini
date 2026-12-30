@@ -1,63 +1,63 @@
 {
-  "updatedAt": "2026年12月29日",
+  "updatedAt": "2026年12月30日",
   "todayDigests": [
     {
-      "id": "auto_20261229_1",
+      "id": "auto_20261230_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "借助Google搜索践行2027新年计划的6个高效技巧",
-      "summary": "Google搜索整合了AI模式、实时对话与预测功能，全方位协助用户制定与执行2027新年目标。这一变化体现了AI工具在日常规划中的深远作用，掌握AI协同规划能显著提升学生的学习效率与自律能力。",
+      "title": "Google 2026年度60项重磅AI发布全景回顾",
+      "summary": "Google按月梳理了2026年最具影响力的60项AI发布，涵盖Gemini 4、Gemini Omni以及Pixel 11等核心软硬件产品。这直观展示了大模型向全模态、端侧深度融合的演进趋势。对同学们而言，这份时间线是了解行业技术迭代脉络、规划AI学习重点和求职方向的极佳参考。",
       "sourceTitle": "Google AI Blog",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
     },
     {
-      "id": "auto_20261229_2",
+      "id": "auto_20261230_2",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "盘点2026年Google最实用的70个AI使用技巧与提示词",
-      "summary": "Google盘点了2026年针对Gemini及相关产品最实用的70个AI技巧与提示词指南。熟练掌握提示词工程（Prompt Engineering）已成为现代学生必备的通用技能，能大幅赋能学术研究与日常工作效率。",
+      "title": "Google 2026年12月最新AI动态速览",
+      "summary": "汇总了Google在2026年12月推出的最新AI功能与技术更新，集中展现了其年底在模型优化与应用生态上的冲刺成果。持续追踪此类月度动态，有助于同学们紧跟一线大厂的最新工具链变化，在日常学习与求职实战中抢占先机。",
       "sourceTitle": "Google AI Blog",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
     },
     {
-      "id": "auto_20261229_3",
+      "id": "auto_20261230_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "赋能动画制作：OpenAI展示生成式AI创作者前沿进展",
-      "summary": "OpenAI展示了艺术创作者如何利用AI生成并精细调整可深度编辑的动画内容。生成式AI正在深刻重塑影视与动画制作流程，相关专业的学生应注重提升人机协作与审美指导等核心竞争力。",
+      "title": "让世界动起来：AI赋能可编辑动画创作",
+      "summary": "OpenAI深入展示了创作者如何借助AI生成并精细调整“完全可编辑”的动画作品，打破了以往生成视频难以二次修改的局限。这一突破意味着AI正从单纯的灵感生成工具进化为可控的生产力引擎。对于数字媒体、设计及相关专业学生而言，掌握AI辅助工作流与人类精细微调的协同能力将成为未来就业的核心竞争力。",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/animating-worlds"
     },
     {
-      "id": "auto_20261229_4",
+      "id": "auto_20261230_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "给机器的十四行诗：OpenAI揭示AI Agent团队的自发涌现行为",
-      "summary": "OpenAI探究了多智能体（AI Agent）协作团队中涌现出的意外创造力与社交行为，并探讨其对AI安全对齐的影响。多智能体协作与AI安全伦理已成为前沿方向，为计算机及相关学科学生提供了极具前景的技术研发与学术研究路径。",
+      "title": "致另一台机器的十四行诗：多智能体团队的涌现行为研究",
+      "summary": "OpenAI深入研究了由多个AI智能体（Agent）组成的团队在协作中展现出的意外创造力与社交行为，并探讨了这对AI对齐与可控性带来的深远影响。随着多智能体系统走向复杂应用，如何引导和约束AI群体的协作成为前沿课题。对计算机与AI安全方向的学生来说，多智能体交互与对齐研究正迅速成为极具潜力的科研与就业新赛道。",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1"
     },
     {
-      "id": "auto_20261229_5",
+      "id": "auto_20261230_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "AI迭代加速引发“未来冲击”：技术焦虑背后的社会思考",
-      "summary": "文章通过大学教授体验智能工具的视角，剖析了人工智能飞速发展给人类社会带来的“未来冲击”与心理焦虑。面对技术迭代对就业市场的冲击，学生应积极培养跨学科综合素养与适应力，学会利用AI加速自身成长而非被技术裹挟。",
+      "title": "AI正引发强烈的“未来冲击”：自动化浪潮下的思考",
+      "summary": "文章通过约翰斯·霍普金斯大学历史学教授的亲身经历，折射出Anthropic等新一代AI软件在后台高效代行人类任务时给人们带来的心理震撼与“未来冲击”。当AI日益深入知识工作与日常生活，传统的职业边界与时间分配方式正在被重构。这启发同学们在大学阶段不仅要学会驾驭AI提效，更需培养AI难以替代的批判性思维与跨学科洞察力。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
     },
     {
-      "id": "auto_20261229_6",
+      "id": "auto_20261230_6",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "麻省理工科技评论公开边境监控与事件调查数据集",
-      "summary": "《麻省理工科技评论》公开了关于高级监控技术与边境安全调查背后的完整数据集。该研究突出了数据分析与技术伦理在深度调查中的重要性，对数据科学、新闻传播与法学专业的学生具有极高的实践参考价值。",
+      "title": "数据揭秘：边境监控技术背后的生命代价",
+      "summary": "《麻省理工科技评论》公开了其关于美墨边境死亡事件调查的底层数据集，揭示了在高度先进监控技术覆盖下依然存在的复杂人道主义与技术治理难题。这一案例展现了数据新闻与技术伦理审查在现实社会中的重要作用。对关注数据科学、公共政策及AI伦理的同学而言，该开源数据集是学习实证分析与反思技术社会影响的宝贵素材。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
     }
