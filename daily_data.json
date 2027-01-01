@@ -1,63 +1,63 @@
 {
-  "updatedAt": "2026年12月31日",
+  "updatedAt": "2027年1月1日",
   "todayDigests": [
     {
-      "id": "auto_20261231_1",
+      "id": "auto_20270101_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "谷歌2026年度盘点：60项重磅AI发布全景回顾",
-      "summary": "谷歌梳理了2026年全年在人工智能领域的重大突破，涵盖Gemini 4、Gemini Omni多模态大模型及Pixel 11硬件等核心成果。这标志着端侧AI与超级多模态正加速走向常态化融合。对学生而言，持续追踪主流生态的工具链迭代，是在未来技术浪潮中保持竞争力的关键。",
+      "title": "60 of our biggest announcements in 2026",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
     },
     {
-      "id": "auto_20261231_2",
+      "id": "auto_20270101_2",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "谷歌2026年12月最新AI进展速览",
-      "summary": "本期汇总了谷歌在2026年12月推出的最新AI功能与技术落地进展。这些高频迭代展现出基础模型向垂直场景快速渗透的趋势。建议同学们关注前沿工具的实际应用技巧，提前将自动化AI流程融入日常学习与科研中。",
+      "title": "The latest AI news we announced in December 2026",
+      "summary": "Here are Google’s latest AI updates from December 2026",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
     },
     {
-      "id": "auto_20261231_3",
+      "id": "auto_20270101_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "赋能动态世界：OpenAI展示可深度编辑的AI动画创作新范式",
-      "summary": "OpenAI进一步展示了创作者如何借助AI生成并精细调整完全可编辑的动画内容。该技术将AI从单纯的“一键生成”推进到专业工作流中的“精准共创”，极大降低了三维与动态视觉创作的门槛。对于传媒、设计与动画专业的同学来说，掌握‘人机协作微调’将成为未来的核心职业技能。",
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/animating-worlds"
     },
     {
-      "id": "auto_20261231_4",
+      "id": "auto_20270101_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "写给另一台机器的十四行诗：多智能体协作中的涌现行为与对齐探索",
-      "summary": "OpenAI深入探讨了AI智能体团队在互动中自发产生的意外创意与社交行为，并借此研究多智能体系统的安全对齐与控制难题。这表明Agent之间的协作正在催生超出预期的自主复杂性。对计算机与交叉学科学生而言，AI安全、对齐理论及多智能体系统工程正成为极具潜力的研究与就业新方向。",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1"
     },
     {
-      "id": "auto_20261231_5",
+      "id": "auto_20270101_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "极度未来震撼：当AI开始重塑认知与劳动形态",
-      "summary": "文章借由大学教授度假时AI助手自主接管复杂脑力劳动的案例，剖析了技术爆发给当代人带来的强烈“未来震撼”与认知冲击。传统知识工作者的生产模式正在被颠覆，单纯依靠信息处理能力的岗位面临重构。青年学子需走出技能单一化的舒适区，着重培养批判性思维、系统架构能力与不可替代的人文洞察。",
+      "title": "AI is giving people an extreme case of future shock",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau...",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
     },
     {
-      "id": "auto_20261231_6",
+      "id": "auto_20270101_6",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "数据背后的真相：《麻省理工科技评论》公开边境高科技监控与死亡事件调查数据",
-      "summary": "该调查披露了尖端监控技术在美墨边境部署后相关死亡事件的海量底层数据，直面科技与人道主义的复杂冲突。这提醒我们技术并非中立，算法部署与数据治理往往伴随深刻的社会与伦理影响。无论是从事数据科学还是工程研发的学生，都需要建立起技术向善的责任感与数据伦理素养。",
+      "title": "See the data behind our investigation of deaths at the border",
+      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data...",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
     }
