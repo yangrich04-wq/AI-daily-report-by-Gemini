@@ -1,63 +1,63 @@
 {
-  "updatedAt": "2027年1月1日",
+  "updatedAt": "2027年1月2日",
   "todayDigests": [
     {
-      "id": "auto_20270101_1",
+      "id": "auto_20270102_1",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "60 of our biggest announcements in 2026",
-      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "title": "谷歌2026年度盘点：60项重大AI技术发布回顾",
+      "summary": "谷歌按月梳理了2026年发布的60项顶尖AI突破，涵盖Gemini 4、多模态Gemini Omni以及Pixel 11等软硬件核心成果。基础大模型与移动终端的深度结合已成行业大势。建议同学们紧跟多模态与端侧AI技术演化，在项目实战中提前积累软硬件协同优化的落地能力。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
     },
     {
-      "id": "auto_20270101_2",
+      "id": "auto_20270102_2",
       "tag": "Google AI 动态",
       "color": "indigo",
       "tab": "capability",
-      "title": "The latest AI news we announced in December 2026",
-      "summary": "Here are Google’s latest AI updates from December 2026",
+      "title": "谷歌2026年12月最新AI进展速览",
+      "summary": "汇总了谷歌在2026年末推出的最新AI功能迭代与技术发布。持续追踪科技巨头的月度更新，有助于同学们敏锐捕捉细分应用场景和工具链的变革趋势。在平时的学术调研与代码实践中，主动结合最新API能显著提升解决实际问题的效率。",
       "sourceTitle": "Google AI Blog",
       "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
     },
     {
-      "id": "auto_20270101_3",
+      "id": "auto_20270102_3",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "Animating worlds",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "title": "赋予画面生命：OpenAI深度展示可完全编辑的AI动画生成",
+      "summary": "OpenAI深入展示了创作者如何借助AI生成并精细编辑完整的动态动画，大幅降低了动态视觉与影视制作的门槛。随着生成式AI深入工业级管线，纯技能型绘图与建模岗位的要求正迅速转变。艺术与计算机交叉领域的同学应尽早掌握AI协同工具，转向创意统筹与工作流编排等高附加值角色。",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/animating-worlds"
     },
     {
-      "id": "auto_20270101_4",
+      "id": "auto_20270102_4",
       "tag": "OpenAI 动态",
       "color": "emerald",
       "tab": "capability",
-      "title": "A Sonnet for Another Machine",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "title": "写给另一台机器的十四行诗：OpenAI探索智能体协作中的突现行为与对齐",
+      "summary": "OpenAI深入调研了多智能体协作中出现的突发性创造与社交行为，探讨了其对大模型对齐与可控性带来的挑战。多智能体系统（Multi-Agent）正在成为AI落地与学术科研的核心前沿。对算法开发和系统架构感兴趣的同学，可重点探索智能体交互逻辑及系统安全评估等高潜力研究方向。",
       "sourceTitle": "OpenAI News",
       "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1"
     },
     {
-      "id": "auto_20270101_5",
+      "id": "auto_20270102_5",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "AI is giving people an extreme case of future shock",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau...",
+      "title": "AI带来的“未来冲击”：当大模型重塑知识生产",
+      "summary": "报道通过历史学教授使用AI代工研究的实例，探讨了AI工具高速演进对从业者心理与工作模式造成的“未来冲击”。传统知识密集型脑力劳动的边界正被大模型全面重写。面对岗位与技能的加速迭代，同学们更应夯实批判性思维、跨学科整合与终身学习能力，避免陷入技能同质化的被动局面。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
     },
     {
-      "id": "auto_20270101_6",
+      "id": "auto_20270102_6",
       "tag": "前沿与政策",
       "color": "cyan",
       "tab": "frontier",
-      "title": "See the data behind our investigation of deaths at the border",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data...",
+      "title": "《麻省理工科技评论》开放调查数据：审视边境高科技监控背后的现实",
+      "summary": "该调查披露了尖端监控技术应用背后的人道危机与数据洞察，并正式对外公开了全部研究数据集。这是数据新闻与实证研究相结合的典型范例。对于学习数据分析、公共政策与AI伦理的同学而言，该案例强调了技术应用必须兼顾社会公平与伦理边界，培养“技术+人文”双重视角至关重要。",
       "sourceTitle": "MIT Technology Review",
       "sourceUrl": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/"
     }
